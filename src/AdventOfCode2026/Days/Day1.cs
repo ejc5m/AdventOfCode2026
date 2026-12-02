@@ -20,7 +20,7 @@ public class AdventOfCodeDay1 : IAdventChallenge
 
         Dictionary<int, int> numberInstances = [];
         
-        //im stupid getvalueordefault would have worked fine here
+        //im stupid, getvalueordefault would have worked fine here
         foreach (int num in numbers)
         {
             if (!numberInstances.TryGetValue(num, out int count))
